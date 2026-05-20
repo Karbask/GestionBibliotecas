@@ -1,0 +1,14 @@
+C:\Workspace\cSharProjects\GestionBibliotecas\obj\Debug\net10.0\GestionBibliotecas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Workspace\cSharProjects\GestionBibliotecas\obj\Debug\net10.0\GestionBibliotecas.AssemblyInfoInputs.cache
+C:\Workspace\cSharProjects\GestionBibliotecas\obj\Debug\net10.0\GestionBibliotecas.AssemblyInfo.cs
+C:\Workspace\cSharProjects\GestionBibliotecas\obj\Debug\net10.0\GestionBibliotecas.csproj.CoreCompileInputs.cache
+C:\Workspace\cSharProjects\GestionBibliotecas\bin\Debug\net10.0\GestionBibliotecas.exe
+C:\Workspace\cSharProjects\GestionBibliotecas\bin\Debug\net10.0\GestionBibliotecas.deps.json
+C:\Workspace\cSharProjects\GestionBibliotecas\bin\Debug\net10.0\GestionBibliotecas.runtimeconfig.json
+C:\Workspace\cSharProjects\GestionBibliotecas\bin\Debug\net10.0\GestionBibliotecas.dll
+C:\Workspace\cSharProjects\GestionBibliotecas\bin\Debug\net10.0\GestionBibliotecas.pdb
+C:\Workspace\cSharProjects\GestionBibliotecas\obj\Debug\net10.0\GestionBibliotecas.dll
+C:\Workspace\cSharProjects\GestionBibliotecas\obj\Debug\net10.0\refint\GestionBibliotecas.dll
+C:\Workspace\cSharProjects\GestionBibliotecas\obj\Debug\net10.0\GestionBibliotecas.pdb
+C:\Workspace\cSharProjects\GestionBibliotecas\obj\Debug\net10.0\GestionBibliotecas.genruntimeconfig.cache
+C:\Workspace\cSharProjects\GestionBibliotecas\obj\Debug\net10.0\ref\GestionBibliotecas.dll
